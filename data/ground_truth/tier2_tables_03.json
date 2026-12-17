@@ -1,0 +1,61 @@
+{
+  "vendor_name": "Boreal Robotics & Sensors Inc.",
+  "invoice_number": "INV-2026-T203-684",
+  "invoice_date": "2026-10-02",
+  "currency": "USD",
+  "subtotal": "13854.75",
+  "discount_amount": "0.00",
+  "tax_amount": "831.28",
+  "grand_total": "14686.03",
+  "line_items": [
+    {
+      "description": "Optical Inspection Camera Module",
+      "quantity": "5",
+      "unit_price": "490.50",
+      "line_total": "2452.50"
+    },
+    {
+      "description": "On-Site Hardware Commissioning",
+      "quantity": "2",
+      "unit_price": "572.25",
+      "line_total": "1144.50"
+    },
+    {
+      "description": "High-Throughput Object Storage Tier",
+      "quantity": "3",
+      "unit_price": "584.25",
+      "line_total": "1752.75"
+    },
+    {
+      "description": "Automated ETL Pipeline Maintenance",
+      "quantity": "12",
+      "unit_price": "586.00",
+      "line_total": "7032.00"
+    },
+    {
+      "description": "Custom Firmware Validation Suite",
+      "quantity": "1",
+      "unit_price": "119.25",
+      "line_total": "119.25"
+    },
+    {
+      "description": "Enterprise SAML SSO Integration",
+      "quantity": "1",
+      "unit_price": "442.50",
+      "line_total": "442.50"
+    },
+    {
+      "description": "Freight Pallet Handling & Customs",
+      "quantity": "3",
+      "unit_price": "97.75",
+      "line_total": "293.25"
+    },
+    {
+      "description": "Precision CNC Aluminum Enclosure",
+      "quantity": "3",
+      "unit_price": "206.00",
+      "line_total": "618.00"
+    }
+  ],
+  "math_invariant_passed": true
+}

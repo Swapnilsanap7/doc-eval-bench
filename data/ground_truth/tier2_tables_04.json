@@ -1,0 +1,49 @@
+{
+  "vendor_name": "Northstar Cloud Systems Inc.",
+  "invoice_number": "INV-2026-T204-648",
+  "invoice_date": "2026-08-19",
+  "currency": "USD",
+  "subtotal": "7242.65",
+  "discount_amount": "0.00",
+  "tax_amount": "579.41",
+  "grand_total": "7822.06",
+  "line_items": [
+    {
+      "description": "Thermal Sensor Calibration Kit",
+      "quantity": "8",
+      "unit_price": "394.00",
+      "line_total": "3152.00"
+    },
+    {
+      "description": "Automated ETL Pipeline Maintenance",
+      "quantity": "10",
+      "unit_price": "198.25",
+      "line_total": "1982.50"
+    },
+    {
+      "description": "Dedicated Technical Account Manager",
+      "quantity": "1",
+      "unit_price": "99.75",
+      "line_total": "99.75"
+    },
+    {
+      "description": "Enterprise SAML SSO Integration",
+      "quantity": "2",
+      "unit_price": "424.95",
+      "line_total": "849.90"
+    },
+    {
+      "description": "Optical Inspection Camera Module",
+      "quantity": "5",
+      "unit_price": "66.25",
+      "line_total": "331.25"
+    },
+    {
+      "description": "High-Throughput Object Storage Tier",
+      "quantity": "3",
+      "unit_price": "275.75",
+      "line_total": "827.25"
+    }
+  ],
+  "math_invariant_passed": true
+}

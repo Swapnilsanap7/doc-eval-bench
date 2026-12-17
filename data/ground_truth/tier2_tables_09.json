@@ -1,0 +1,55 @@
+{
+  "vendor_name": "Solstice Industrial Supply Co.",
+  "invoice_number": "INV-2026-T209-944",
+  "invoice_date": "2026-05-07",
+  "currency": "USD",
+  "subtotal": "9723.95",
+  "discount_amount": "0.00",
+  "tax_amount": "777.92",
+  "grand_total": "10501.87",
+  "line_items": [
+    {
+      "description": "GPU Inference Compute Allocation",
+      "quantity": "1",
+      "unit_price": "607.75",
+      "line_total": "607.75"
+    },
+    {
+      "description": "Custom Firmware Validation Suite",
+      "quantity": "3",
+      "unit_price": "254.25",
+      "line_total": "762.75"
+    },
+    {
+      "description": "Managed Kubernetes Cluster Nodes",
+      "quantity": "4",
+      "unit_price": "499.95",
+      "line_total": "1999.80"
+    },
+    {
+      "description": "High-Throughput Object Storage Tier",
+      "quantity": "8",
+      "unit_price": "500.50",
+      "line_total": "4004.00"
+    },
+    {
+      "description": "Optical Inspection Camera Module",
+      "quantity": "12",
+      "unit_price": "72.25",
+      "line_total": "867.00"
+    },
+    {
+      "description": "Automated ETL Pipeline Maintenance",
+      "quantity": "3",
+      "unit_price": "108.25",
+      "line_total": "324.75"
+    },
+    {
+      "description": "Thermal Sensor Calibration Kit",
+      "quantity": "2",
+      "unit_price": "578.95",
+      "line_total": "1157.90"
+    }
+  ],
+  "math_invariant_passed": true
+}

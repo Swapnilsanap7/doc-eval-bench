@@ -1,0 +1,43 @@
+{
+  "vendor_name": "Pacific Rim Semiconductors",
+  "invoice_number": "INV-2026-T309-291",
+  "invoice_date": "2026-07-31",
+  "currency": "USD",
+  "subtotal": "17071.85",
+  "discount_amount": "0.00",
+  "tax_amount": "1365.75",
+  "grand_total": "18437.60",
+  "line_items": [
+    {
+      "description": "Thermal Sensor Calibration Kit",
+      "quantity": "10",
+      "unit_price": "380.95",
+      "line_total": "3809.50"
+    },
+    {
+      "description": "Freight Pallet Handling & Customs",
+      "quantity": "12",
+      "unit_price": "59.75",
+      "line_total": "717.00"
+    },
+    {
+      "description": "Cross-Region Replication Bandwidth",
+      "quantity": "3",
+      "unit_price": "461.95",
+      "line_total": "1385.85"
+    },
+    {
+      "description": "Automated ETL Pipeline Maintenance",
+      "quantity": "10",
+      "unit_price": "503.95",
+      "line_total": "5039.50"
+    },
+    {
+      "description": "Precision CNC Aluminum Enclosure",
+      "quantity": "10",
+      "unit_price": "612.00",
+      "line_total": "6120.00"
+    }
+  ],
+  "math_invariant_passed": true
+}

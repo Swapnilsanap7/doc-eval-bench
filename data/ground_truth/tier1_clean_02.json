@@ -1,0 +1,37 @@
+{
+  "vendor_name": "Solstice Industrial Supply Co.",
+  "invoice_number": "INV-2026-T102-849",
+  "invoice_date": "2026-03-23",
+  "currency": "USD",
+  "subtotal": "4903.75",
+  "discount_amount": "0.00",
+  "tax_amount": "392.30",
+  "grand_total": "5296.05",
+  "line_items": [
+    {
+      "description": "Automated ETL Pipeline Maintenance",
+      "quantity": "2",
+      "unit_price": "315.50",
+      "line_total": "631.00"
+    },
+    {
+      "description": "Enterprise SAML SSO Integration",
+      "quantity": "8",
+      "unit_price": "93.50",
+      "line_total": "748.00"
+    },
+    {
+      "description": "Precision CNC Aluminum Enclosure",
+      "quantity": "8",
+      "unit_price": "344.50",
+      "line_total": "2756.00"
+    },
+    {
+      "description": "Custom Firmware Validation Suite",
+      "quantity": "3",
+      "unit_price": "256.25",
+      "line_total": "768.75"
+    }
+  ],
+  "math_invariant_passed": true
+}

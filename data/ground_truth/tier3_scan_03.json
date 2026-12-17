@@ -1,0 +1,43 @@
+{
+  "vendor_name": "Helios Precision Manufacturing",
+  "invoice_number": "INV-2026-T303-676",
+  "invoice_date": "2026-02-17",
+  "currency": "USD",
+  "subtotal": "11831.60",
+  "discount_amount": "0.00",
+  "tax_amount": "946.53",
+  "grand_total": "12778.13",
+  "line_items": [
+    {
+      "description": "On-Site Hardware Commissioning",
+      "quantity": "8",
+      "unit_price": "583.95",
+      "line_total": "4671.60"
+    },
+    {
+      "description": "Precision CNC Aluminum Enclosure",
+      "quantity": "8",
+      "unit_price": "190.25",
+      "line_total": "1522.00"
+    },
+    {
+      "description": "Automated ETL Pipeline Maintenance",
+      "quantity": "10",
+      "unit_price": "342.25",
+      "line_total": "3422.50"
+    },
+    {
+      "description": "Managed Kubernetes Cluster Nodes",
+      "quantity": "2",
+      "unit_price": "541.75",
+      "line_total": "1083.50"
+    },
+    {
+      "description": "Annual Security & SOC2 Audit Support",
+      "quantity": "2",
+      "unit_price": "566.00",
+      "line_total": "1132.00"
+    }
+  ],
+  "math_invariant_passed": true
+}

@@ -1,0 +1,364 @@
+{
+  "documents": [
+    {
+      "doc_id": "tier1_clean_01",
+      "tier": 1,
+      "tier_name": "Clean digital",
+      "pdf_path": "data/golden_pdfs/tier1_clean_01.pdf",
+      "gt_path": "data/ground_truth/tier1_clean_01.json",
+      "is_canary": true,
+      "challenge_notes": "Native computer-generated single-column PDFs with standard fonts"
+    },
+    {
+      "doc_id": "tier1_clean_02",
+      "tier": 1,
+      "tier_name": "Clean digital",
+      "pdf_path": "data/golden_pdfs/tier1_clean_02.pdf",
+      "gt_path": "data/ground_truth/tier1_clean_02.json",
+      "is_canary": true,
+      "challenge_notes": "Native computer-generated single-column PDFs with standard fonts"
+    },
+    {
+      "doc_id": "tier1_clean_03",
+      "tier": 1,
+      "tier_name": "Clean digital",
+      "pdf_path": "data/golden_pdfs/tier1_clean_03.pdf",
+      "gt_path": "data/ground_truth/tier1_clean_03.json",
+      "is_canary": true,
+      "challenge_notes": "Native computer-generated single-column PDFs with standard fonts"
+    },
+    {
+      "doc_id": "tier1_clean_04",
+      "tier": 1,
+      "tier_name": "Clean digital",
+      "pdf_path": "data/golden_pdfs/tier1_clean_04.pdf",
+      "gt_path": "data/ground_truth/tier1_clean_04.json",
+      "is_canary": false,
+      "challenge_notes": "Native computer-generated single-column PDFs with standard fonts"
+    },
+    {
+      "doc_id": "tier1_clean_05",
+      "tier": 1,
+      "tier_name": "Clean digital",
+      "pdf_path": "data/golden_pdfs/tier1_clean_05.pdf",
+      "gt_path": "data/ground_truth/tier1_clean_05.json",
+      "is_canary": false,
+      "challenge_notes": "Native computer-generated single-column PDFs with standard fonts"
+    },
+    {
+      "doc_id": "tier1_clean_06",
+      "tier": 1,
+      "tier_name": "Clean digital",
+      "pdf_path": "data/golden_pdfs/tier1_clean_06.pdf",
+      "gt_path": "data/ground_truth/tier1_clean_06.json",
+      "is_canary": false,
+      "challenge_notes": "Native computer-generated single-column PDFs with standard fonts"
+    },
+    {
+      "doc_id": "tier1_clean_07",
+      "tier": 1,
+      "tier_name": "Clean digital",
+      "pdf_path": "data/golden_pdfs/tier1_clean_07.pdf",
+      "gt_path": "data/ground_truth/tier1_clean_07.json",
+      "is_canary": false,
+      "challenge_notes": "Native computer-generated single-column PDFs with standard fonts"
+    },
+    {
+      "doc_id": "tier1_clean_08",
+      "tier": 1,
+      "tier_name": "Clean digital",
+      "pdf_path": "data/golden_pdfs/tier1_clean_08.pdf",
+      "gt_path": "data/ground_truth/tier1_clean_08.json",
+      "is_canary": false,
+      "challenge_notes": "Native computer-generated single-column PDFs with standard fonts"
+    },
+    {
+      "doc_id": "tier1_clean_09",
+      "tier": 1,
+      "tier_name": "Clean digital",
+      "pdf_path": "data/golden_pdfs/tier1_clean_09.pdf",
+      "gt_path": "data/ground_truth/tier1_clean_09.json",
+      "is_canary": false,
+      "challenge_notes": "Native computer-generated single-column PDFs with standard fonts"
+    },
+    {
+      "doc_id": "tier1_clean_10",
+      "tier": 1,
+      "tier_name": "Clean digital",
+      "pdf_path": "data/golden_pdfs/tier1_clean_10.pdf",
+      "gt_path": "data/ground_truth/tier1_clean_10.json",
+      "is_canary": false,
+      "challenge_notes": "Native computer-generated single-column PDFs with standard fonts"
+    },
+    {
+      "doc_id": "tier2_tables_01",
+      "tier": 2,
+      "tier_name": "Complex tables",
+      "pdf_path": "data/golden_pdfs/tier2_tables_01.pdf",
+      "gt_path": "data/ground_truth/tier2_tables_01.json",
+      "is_canary": true,
+      "challenge_notes": "Multi-column interleaved blocks, grouped sub-headers, and multi-page splits"
+    },
+    {
+      "doc_id": "tier2_tables_02",
+      "tier": 2,
+      "tier_name": "Complex tables",
+      "pdf_path": "data/golden_pdfs/tier2_tables_02.pdf",
+      "gt_path": "data/ground_truth/tier2_tables_02.json",
+      "is_canary": true,
+      "challenge_notes": "Multi-column interleaved blocks, grouped sub-headers, and multi-page splits"
+    },
+    {
+      "doc_id": "tier2_tables_03",
+      "tier": 2,
+      "tier_name": "Complex tables",
+      "pdf_path": "data/golden_pdfs/tier2_tables_03.pdf",
+      "gt_path": "data/ground_truth/tier2_tables_03.json",
+      "is_canary": true,
+      "challenge_notes": "Multi-column interleaved blocks, grouped sub-headers, and multi-page splits"
+    },
+    {
+      "doc_id": "tier2_tables_04",
+      "tier": 2,
+      "tier_name": "Complex tables",
+      "pdf_path": "data/golden_pdfs/tier2_tables_04.pdf",
+      "gt_path": "data/ground_truth/tier2_tables_04.json",
+      "is_canary": false,
+      "challenge_notes": "Multi-column interleaved blocks, grouped sub-headers, and multi-page splits"
+    },
+    {
+      "doc_id": "tier2_tables_05",
+      "tier": 2,
+      "tier_name": "Complex tables",
+      "pdf_path": "data/golden_pdfs/tier2_tables_05.pdf",
+      "gt_path": "data/ground_truth/tier2_tables_05.json",
+      "is_canary": false,
+      "challenge_notes": "Multi-column interleaved blocks, grouped sub-headers, and multi-page splits"
+    },
+    {
+      "doc_id": "tier2_tables_06",
+      "tier": 2,
+      "tier_name": "Complex tables",
+      "pdf_path": "data/golden_pdfs/tier2_tables_06.pdf",
+      "gt_path": "data/ground_truth/tier2_tables_06.json",
+      "is_canary": false,
+      "challenge_notes": "Multi-column interleaved blocks, grouped sub-headers, and multi-page splits"
+    },
+    {
+      "doc_id": "tier2_tables_07",
+      "tier": 2,
+      "tier_name": "Complex tables",
+      "pdf_path": "data/golden_pdfs/tier2_tables_07.pdf",
+      "gt_path": "data/ground_truth/tier2_tables_07.json",
+      "is_canary": false,
+      "challenge_notes": "Multi-column interleaved blocks, grouped sub-headers, and multi-page splits"
+    },
+    {
+      "doc_id": "tier2_tables_08",
+      "tier": 2,
+      "tier_name": "Complex tables",
+      "pdf_path": "data/golden_pdfs/tier2_tables_08.pdf",
+      "gt_path": "data/ground_truth/tier2_tables_08.json",
+      "is_canary": false,
+      "challenge_notes": "Multi-column interleaved blocks, grouped sub-headers, and multi-page splits"
+    },
+    {
+      "doc_id": "tier2_tables_09",
+      "tier": 2,
+      "tier_name": "Complex tables",
+      "pdf_path": "data/golden_pdfs/tier2_tables_09.pdf",
+      "gt_path": "data/ground_truth/tier2_tables_09.json",
+      "is_canary": false,
+      "challenge_notes": "Multi-column interleaved blocks, grouped sub-headers, and multi-page splits"
+    },
+    {
+      "doc_id": "tier2_tables_10",
+      "tier": 2,
+      "tier_name": "Complex tables",
+      "pdf_path": "data/golden_pdfs/tier2_tables_10.pdf",
+      "gt_path": "data/ground_truth/tier2_tables_10.json",
+      "is_canary": false,
+      "challenge_notes": "Multi-column interleaved blocks, grouped sub-headers, and multi-page splits"
+    },
+    {
+      "doc_id": "tier3_scan_01",
+      "tier": 3,
+      "tier_name": "Degraded scans",
+      "pdf_path": "data/golden_pdfs/tier3_scan_01.pdf",
+      "gt_path": "data/ground_truth/tier3_scan_01.json",
+      "is_canary": true,
+      "challenge_notes": "110-145 DPI rasterized image-only scans with rotation, shadows, stamps, and JPEG noise"
+    },
+    {
+      "doc_id": "tier3_scan_02",
+      "tier": 3,
+      "tier_name": "Degraded scans",
+      "pdf_path": "data/golden_pdfs/tier3_scan_02.pdf",
+      "gt_path": "data/ground_truth/tier3_scan_02.json",
+      "is_canary": true,
+      "challenge_notes": "110-145 DPI rasterized image-only scans with rotation, shadows, stamps, and JPEG noise"
+    },
+    {
+      "doc_id": "tier3_scan_03",
+      "tier": 3,
+      "tier_name": "Degraded scans",
+      "pdf_path": "data/golden_pdfs/tier3_scan_03.pdf",
+      "gt_path": "data/ground_truth/tier3_scan_03.json",
+      "is_canary": true,
+      "challenge_notes": "110-145 DPI rasterized image-only scans with rotation, shadows, stamps, and JPEG noise"
+    },
+    {
+      "doc_id": "tier3_scan_04",
+      "tier": 3,
+      "tier_name": "Degraded scans",
+      "pdf_path": "data/golden_pdfs/tier3_scan_04.pdf",
+      "gt_path": "data/ground_truth/tier3_scan_04.json",
+      "is_canary": false,
+      "challenge_notes": "110-145 DPI rasterized image-only scans with rotation, shadows, stamps, and JPEG noise"
+    },
+    {
+      "doc_id": "tier3_scan_05",
+      "tier": 3,
+      "tier_name": "Degraded scans",
+      "pdf_path": "data/golden_pdfs/tier3_scan_05.pdf",
+      "gt_path": "data/ground_truth/tier3_scan_05.json",
+      "is_canary": false,
+      "challenge_notes": "110-145 DPI rasterized image-only scans with rotation, shadows, stamps, and JPEG noise"
+    },
+    {
+      "doc_id": "tier3_scan_06",
+      "tier": 3,
+      "tier_name": "Degraded scans",
+      "pdf_path": "data/golden_pdfs/tier3_scan_06.pdf",
+      "gt_path": "data/ground_truth/tier3_scan_06.json",
+      "is_canary": false,
+      "challenge_notes": "110-145 DPI rasterized image-only scans with rotation, shadows, stamps, and JPEG noise"
+    },
+    {
+      "doc_id": "tier3_scan_07",
+      "tier": 3,
+      "tier_name": "Degraded scans",
+      "pdf_path": "data/golden_pdfs/tier3_scan_07.pdf",
+      "gt_path": "data/ground_truth/tier3_scan_07.json",
+      "is_canary": false,
+      "challenge_notes": "110-145 DPI rasterized image-only scans with rotation, shadows, stamps, and JPEG noise"
+    },
+    {
+      "doc_id": "tier3_scan_08",
+      "tier": 3,
+      "tier_name": "Degraded scans",
+      "pdf_path": "data/golden_pdfs/tier3_scan_08.pdf",
+      "gt_path": "data/ground_truth/tier3_scan_08.json",
+      "is_canary": false,
+      "challenge_notes": "110-145 DPI rasterized image-only scans with rotation, shadows, stamps, and JPEG noise"
+    },
+    {
+      "doc_id": "tier3_scan_09",
+      "tier": 3,
+      "tier_name": "Degraded scans",
+      "pdf_path": "data/golden_pdfs/tier3_scan_09.pdf",
+      "gt_path": "data/ground_truth/tier3_scan_09.json",
+      "is_canary": false,
+      "challenge_notes": "110-145 DPI rasterized image-only scans with rotation, shadows, stamps, and JPEG noise"
+    },
+    {
+      "doc_id": "tier3_scan_10",
+      "tier": 3,
+      "tier_name": "Degraded scans",
+      "pdf_path": "data/golden_pdfs/tier3_scan_10.pdf",
+      "gt_path": "data/ground_truth/tier3_scan_10.json",
+      "is_canary": false,
+      "challenge_notes": "110-145 DPI rasterized image-only scans with rotation, shadows, stamps, and JPEG noise"
+    },
+    {
+      "doc_id": "tier4_edge_01",
+      "tier": 4,
+      "tier_name": "Edge cases",
+      "pdf_path": "data/golden_pdfs/tier4_edge_01.pdf",
+      "gt_path": "data/ground_truth/tier4_edge_01.json",
+      "is_canary": true,
+      "challenge_notes": "Mixed currencies, invoice discounts, tax-exempt items, non-US dates, handwritten notes"
+    },
+    {
+      "doc_id": "tier4_edge_02",
+      "tier": 4,
+      "tier_name": "Edge cases",
+      "pdf_path": "data/golden_pdfs/tier4_edge_02.pdf",
+      "gt_path": "data/ground_truth/tier4_edge_02.json",
+      "is_canary": true,
+      "challenge_notes": "Mixed currencies, invoice discounts, tax-exempt items, non-US dates, handwritten notes"
+    },
+    {
+      "doc_id": "tier4_edge_03",
+      "tier": 4,
+      "tier_name": "Edge cases",
+      "pdf_path": "data/golden_pdfs/tier4_edge_03.pdf",
+      "gt_path": "data/ground_truth/tier4_edge_03.json",
+      "is_canary": true,
+      "challenge_notes": "Mixed currencies, invoice discounts, tax-exempt items, non-US dates, handwritten notes"
+    },
+    {
+      "doc_id": "tier4_edge_04",
+      "tier": 4,
+      "tier_name": "Edge cases",
+      "pdf_path": "data/golden_pdfs/tier4_edge_04.pdf",
+      "gt_path": "data/ground_truth/tier4_edge_04.json",
+      "is_canary": false,
+      "challenge_notes": "Mixed currencies, invoice discounts, tax-exempt items, non-US dates, handwritten notes"
+    },
+    {
+      "doc_id": "tier4_edge_05",
+      "tier": 4,
+      "tier_name": "Edge cases",
+      "pdf_path": "data/golden_pdfs/tier4_edge_05.pdf",
+      "gt_path": "data/ground_truth/tier4_edge_05.json",
+      "is_canary": false,
+      "challenge_notes": "Mixed currencies, invoice discounts, tax-exempt items, non-US dates, handwritten notes"
+    },
+    {
+      "doc_id": "tier4_edge_06",
+      "tier": 4,
+      "tier_name": "Edge cases",
+      "pdf_path": "data/golden_pdfs/tier4_edge_06.pdf",
+      "gt_path": "data/ground_truth/tier4_edge_06.json",
+      "is_canary": false,
+      "challenge_notes": "Mixed currencies, invoice discounts, tax-exempt items, non-US dates, handwritten notes"
+    },
+    {
+      "doc_id": "tier4_edge_07",
+      "tier": 4,
+      "tier_name": "Edge cases",
+      "pdf_path": "data/golden_pdfs/tier4_edge_07.pdf",
+      "gt_path": "data/ground_truth/tier4_edge_07.json",
+      "is_canary": false,
+      "challenge_notes": "Mixed currencies, invoice discounts, tax-exempt items, non-US dates, handwritten notes"
+    },
+    {
+      "doc_id": "tier4_edge_08",
+      "tier": 4,
+      "tier_name": "Edge cases",
+      "pdf_path": "data/golden_pdfs/tier4_edge_08.pdf",
+      "gt_path": "data/ground_truth/tier4_edge_08.json",
+      "is_canary": false,
+      "challenge_notes": "Mixed currencies, invoice discounts, tax-exempt items, non-US dates, handwritten notes"
+    },
+    {
+      "doc_id": "tier4_edge_09",
+      "tier": 4,
+      "tier_name": "Edge cases",
+      "pdf_path": "data/golden_pdfs/tier4_edge_09.pdf",
+      "gt_path": "data/ground_truth/tier4_edge_09.json",
+      "is_canary": false,
+      "challenge_notes": "Mixed currencies, invoice discounts, tax-exempt items, non-US dates, handwritten notes"
+    },
+    {
+      "doc_id": "tier4_edge_10",
+      "tier": 4,
+      "tier_name": "Edge cases",
+      "pdf_path": "data/golden_pdfs/tier4_edge_10.pdf",
+      "gt_path": "data/ground_truth/tier4_edge_10.json",
+      "is_canary": false,
+      "challenge_notes": "Mixed currencies, invoice discounts, tax-exempt items, non-US dates, handwritten notes"
+    }
+  ]
+}

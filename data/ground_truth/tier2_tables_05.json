@@ -1,0 +1,61 @@
+{
+  "vendor_name": "Vanguard Logistics & Freight Ltd.",
+  "invoice_number": "INV-2026-T205-908",
+  "invoice_date": "2026-08-23",
+  "currency": "USD",
+  "subtotal": "13033.75",
+  "discount_amount": "0.00",
+  "tax_amount": "1107.87",
+  "grand_total": "14141.62",
+  "line_items": [
+    {
+      "description": "On-Site Hardware Commissioning",
+      "quantity": "2",
+      "unit_price": "101.00",
+      "line_total": "202.00"
+    },
+    {
+      "description": "High-Throughput Object Storage Tier",
+      "quantity": "3",
+      "unit_price": "597.95",
+      "line_total": "1793.85"
+    },
+    {
+      "description": "Freight Pallet Handling & Customs",
+      "quantity": "12",
+      "unit_price": "435.00",
+      "line_total": "5220.00"
+    },
+    {
+      "description": "Cross-Region Replication Bandwidth",
+      "quantity": "2",
+      "unit_price": "400.95",
+      "line_total": "801.90"
+    },
+    {
+      "description": "Annual Security & SOC2 Audit Support",
+      "quantity": "3",
+      "unit_price": "225.50",
+      "line_total": "676.50"
+    },
+    {
+      "description": "Automated ETL Pipeline Maintenance",
+      "quantity": "12",
+      "unit_price": "221.00",
+      "line_total": "2652.00"
+    },
+    {
+      "description": "Precision CNC Aluminum Enclosure",
+      "quantity": "3",
+      "unit_price": "140.00",
+      "line_total": "420.00"
+    },
+    {
+      "description": "Dedicated Technical Account Manager",
+      "quantity": "5",
+      "unit_price": "253.50",
+      "line_total": "1267.50"
+    }
+  ],
+  "math_invariant_passed": true
+}

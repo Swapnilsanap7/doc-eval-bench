@@ -1,0 +1,53 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "doc-eval-bench"
+version = "1.0.0"
+description = "Unified Document Extraction Benchmark, Automated Eval Harness, and FastMCP Tool Server"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "pydantic>=2.9.0",
+    "pymupdf>=1.24.10",
+    "pdfplumber>=0.11.4",
+    "pypdfium2>=4.30.0",
+    "pillow>=10.4.0",
+    "reportlab>=4.2.2",
+    "rapidfuzz>=3.9.7",
+    "scipy>=1.14.1",
+    "numpy>=2.0.0",
+    "typer>=0.12.5",
+    "rich>=13.8.0",
+    "python-dotenv>=1.0.1",
+    "openai>=1.52.0",
+    "google-genai>=1.0.0",
+    "fastmcp>=2.0.0",
+    "opentelemetry-api>=1.27.0",
+    "opentelemetry-sdk>=1.27.0",
+]
+
+[project.optional-dependencies]
+docling = [
+    "docling>=2.15.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+    "pytest-asyncio>=0.24.0",
+]
+
+[project.scripts]
+bench = "doc_eval.cli:app"
+bench-mcp = "doc_eval.mcp_server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/doc_eval"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+pythonpath = ["src"]

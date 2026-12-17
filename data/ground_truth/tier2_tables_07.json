@@ -1,0 +1,49 @@
+{
+  "vendor_name": "Kestrel Security Advisory LLC",
+  "invoice_number": "INV-2026-T207-705",
+  "invoice_date": "2026-03-31",
+  "currency": "USD",
+  "subtotal": "16669.85",
+  "discount_amount": "0.00",
+  "tax_amount": "1666.98",
+  "grand_total": "18336.83",
+  "line_items": [
+    {
+      "description": "Precision CNC Aluminum Enclosure",
+      "quantity": "8",
+      "unit_price": "567.75",
+      "line_total": "4542.00"
+    },
+    {
+      "description": "Custom Firmware Validation Suite",
+      "quantity": "8",
+      "unit_price": "534.95",
+      "line_total": "4279.60"
+    },
+    {
+      "description": "Freight Pallet Handling & Customs",
+      "quantity": "2",
+      "unit_price": "308.75",
+      "line_total": "617.50"
+    },
+    {
+      "description": "On-Site Hardware Commissioning",
+      "quantity": "8",
+      "unit_price": "529.75",
+      "line_total": "4238.00"
+    },
+    {
+      "description": "Enterprise SAML SSO Integration",
+      "quantity": "8",
+      "unit_price": "55.50",
+      "line_total": "444.00"
+    },
+    {
+      "description": "Cross-Region Replication Bandwidth",
+      "quantity": "5",
+      "unit_price": "509.75",
+      "line_total": "2548.75"
+    }
+  ],
+  "math_invariant_passed": true
+}

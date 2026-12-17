@@ -1,0 +1,43 @@
+{
+  "vendor_name": "Alpenwerk Analytics GmbH",
+  "invoice_number": "INV-2026-T404-380",
+  "invoice_date": "2026-09-05",
+  "currency": "CHF",
+  "subtotal": "20879.60",
+  "discount_amount": "1043.98",
+  "tax_amount": "1686.03",
+  "grand_total": "21521.65",
+  "line_items": [
+    {
+      "description": "Dedicated Technical Account Manager",
+      "quantity": "10",
+      "unit_price": "513.75",
+      "line_total": "5137.50"
+    },
+    {
+      "description": "High-Throughput Object Storage Tier",
+      "quantity": "10",
+      "unit_price": "168.95",
+      "line_total": "1689.50"
+    },
+    {
+      "description": "GPU Inference Compute Allocation",
+      "quantity": "12",
+      "unit_price": "667.25",
+      "line_total": "8007.00"
+    },
+    {
+      "description": "Precision CNC Aluminum Enclosure",
+      "quantity": "8",
+      "unit_price": "422.95",
+      "line_total": "3383.60"
+    },
+    {
+      "description": "Optical Inspection Camera Module",
+      "quantity": "4",
+      "unit_price": "665.50",
+      "line_total": "2662.00"
+    }
+  ],
+  "math_invariant_passed": true
+}

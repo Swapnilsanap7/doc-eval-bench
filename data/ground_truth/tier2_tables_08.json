@@ -1,0 +1,67 @@
+{
+  "vendor_name": "Meridian Data Infrastructure Corp.",
+  "invoice_number": "INV-2026-T208-204",
+  "invoice_date": "2026-06-27",
+  "currency": "USD",
+  "subtotal": "8027.55",
+  "discount_amount": "0.00",
+  "tax_amount": "802.76",
+  "grand_total": "8830.31",
+  "line_items": [
+    {
+      "description": "Optical Inspection Camera Module",
+      "quantity": "4",
+      "unit_price": "640.95",
+      "line_total": "2563.80"
+    },
+    {
+      "description": "Precision CNC Aluminum Enclosure",
+      "quantity": "1",
+      "unit_price": "226.50",
+      "line_total": "226.50"
+    },
+    {
+      "description": "Cross-Region Replication Bandwidth",
+      "quantity": "1",
+      "unit_price": "151.75",
+      "line_total": "151.75"
+    },
+    {
+      "description": "Thermal Sensor Calibration Kit",
+      "quantity": "1",
+      "unit_price": "449.25",
+      "line_total": "449.25"
+    },
+    {
+      "description": "Automated ETL Pipeline Maintenance",
+      "quantity": "4",
+      "unit_price": "165.95",
+      "line_total": "663.80"
+    },
+    {
+      "description": "Enterprise SAML SSO Integration",
+      "quantity": "8",
+      "unit_price": "90.50",
+      "line_total": "724.00"
+    },
+    {
+      "description": "Custom Firmware Validation Suite",
+      "quantity": "1",
+      "unit_price": "70.95",
+      "line_total": "70.95"
+    },
+    {
+      "description": "Annual Security & SOC2 Audit Support",
+      "quantity": "5",
+      "unit_price": "340.50",
+      "line_total": "1702.50"
+    },
+    {
+      "description": "GPU Inference Compute Allocation",
+      "quantity": "4",
+      "unit_price": "368.75",
+      "line_total": "1475.00"
+    }
+  ],
+  "math_invariant_passed": true
+}

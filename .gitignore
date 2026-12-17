@@ -1,0 +1,30 @@
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Secrets & local env
+.env
+.env.local
+
+# Benchmark runtime artifacts (keep latest.jsonl & dashboard/public/results.json if desired)
+results/*.db
+results/traces.jsonl
+
+# Node / Next.js dashboard
+dashboard/node_modules/
+dashboard/.next/
+dashboard/out/
+dashboard/.vercel/
+dashboard/npm-debug.log*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+eval_harness_parser_benchmark_plan.docx
+

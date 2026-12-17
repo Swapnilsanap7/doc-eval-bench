@@ -1,0 +1,37 @@
+{
+  "vendor_name": "Vanguard Logistics & Freight Ltd.",
+  "invoice_number": "INV-2026-T302-230",
+  "invoice_date": "2026-08-20",
+  "currency": "USD",
+  "subtotal": "4528.55",
+  "discount_amount": "0.00",
+  "tax_amount": "384.93",
+  "grand_total": "4913.48",
+  "line_items": [
+    {
+      "description": "High-Throughput Object Storage Tier",
+      "quantity": "5",
+      "unit_price": "341.95",
+      "line_total": "1709.75"
+    },
+    {
+      "description": "Dedicated Technical Account Manager",
+      "quantity": "4",
+      "unit_price": "179.95",
+      "line_total": "719.80"
+    },
+    {
+      "description": "Enterprise SAML SSO Integration",
+      "quantity": "4",
+      "unit_price": "387.25",
+      "line_total": "1549.00"
+    },
+    {
+      "description": "Precision CNC Aluminum Enclosure",
+      "quantity": "5",
+      "unit_price": "110.00",
+      "line_total": "550.00"
+    }
+  ],
+  "math_invariant_passed": true
+}

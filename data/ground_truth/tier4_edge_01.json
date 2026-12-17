@@ -1,0 +1,43 @@
+{
+  "vendor_name": "Kestrel Security Advisory LLC",
+  "invoice_number": "INV-2026-T401-658",
+  "invoice_date": "2026-05-29",
+  "currency": "EUR",
+  "subtotal": "8879.75",
+  "discount_amount": "443.99",
+  "tax_amount": "674.86",
+  "grand_total": "9110.62",
+  "line_items": [
+    {
+      "description": "Freight Pallet Handling & Customs",
+      "quantity": "5",
+      "unit_price": "61.00",
+      "line_total": "305.00"
+    },
+    {
+      "description": "Thermal Sensor Calibration Kit",
+      "quantity": "4",
+      "unit_price": "645.50",
+      "line_total": "2582.00"
+    },
+    {
+      "description": "Custom Firmware Validation Suite",
+      "quantity": "4",
+      "unit_price": "632.25",
+      "line_total": "2529.00"
+    },
+    {
+      "description": "Optical Inspection Camera Module",
+      "quantity": "5",
+      "unit_price": "523.75",
+      "line_total": "2618.75"
+    },
+    {
+      "description": "On-Site Hardware Commissioning",
+      "quantity": "10",
+      "unit_price": "84.50",
+      "line_total": "845.00"
+    }
+  ],
+  "math_invariant_passed": true
+}

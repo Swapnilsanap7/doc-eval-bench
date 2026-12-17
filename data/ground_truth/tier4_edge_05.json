@@ -1,0 +1,31 @@
+{
+  "vendor_name": "Thames Valley BioLabs Ltd.",
+  "invoice_number": "INV-2026-T405-305",
+  "invoice_date": "2026-10-21",
+  "currency": "AUD",
+  "subtotal": "6879.95",
+  "discount_amount": "344.00",
+  "tax_amount": "555.56",
+  "grand_total": "7091.51",
+  "line_items": [
+    {
+      "description": "Dedicated Technical Account Manager",
+      "quantity": "12",
+      "unit_price": "408.00",
+      "line_total": "4896.00"
+    },
+    {
+      "description": "Enterprise SAML SSO Integration",
+      "quantity": "1",
+      "unit_price": "304.95",
+      "line_total": "304.95"
+    },
+    {
+      "description": "Precision CNC Aluminum Enclosure",
+      "quantity": "4",
+      "unit_price": "419.75",
+      "line_total": "1679.00"
+    }
+  ],
+  "math_invariant_passed": true
+}

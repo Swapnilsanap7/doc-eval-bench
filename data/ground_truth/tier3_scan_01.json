@@ -1,0 +1,37 @@
+{
+  "vendor_name": "Northstar Cloud Systems Inc.",
+  "invoice_number": "INV-2026-T301-793",
+  "invoice_date": "2026-04-10",
+  "currency": "USD",
+  "subtotal": "15545.40",
+  "discount_amount": "0.00",
+  "tax_amount": "1243.63",
+  "grand_total": "16789.03",
+  "line_items": [
+    {
+      "description": "Precision CNC Aluminum Enclosure",
+      "quantity": "5",
+      "unit_price": "540.00",
+      "line_total": "2700.00"
+    },
+    {
+      "description": "High-Throughput Object Storage Tier",
+      "quantity": "4",
+      "unit_price": "300.00",
+      "line_total": "1200.00"
+    },
+    {
+      "description": "Managed Kubernetes Cluster Nodes",
+      "quantity": "12",
+      "unit_price": "454.95",
+      "line_total": "5459.40"
+    },
+    {
+      "description": "Annual Security & SOC2 Audit Support",
+      "quantity": "12",
+      "unit_price": "515.50",
+      "line_total": "6186.00"
+    }
+  ],
+  "math_invariant_passed": true
+}

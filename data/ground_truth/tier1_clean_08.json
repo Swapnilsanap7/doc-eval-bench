@@ -1,0 +1,43 @@
+{
+  "vendor_name": "Vanguard Logistics & Freight Ltd.",
+  "invoice_number": "INV-2026-T108-946",
+  "invoice_date": "2026-09-13",
+  "currency": "USD",
+  "subtotal": "9543.25",
+  "discount_amount": "0.00",
+  "tax_amount": "763.46",
+  "grand_total": "10306.71",
+  "line_items": [
+    {
+      "description": "Thermal Sensor Calibration Kit",
+      "quantity": "3",
+      "unit_price": "643.50",
+      "line_total": "1930.50"
+    },
+    {
+      "description": "Annual Security & SOC2 Audit Support",
+      "quantity": "2",
+      "unit_price": "623.25",
+      "line_total": "1246.50"
+    },
+    {
+      "description": "Freight Pallet Handling & Customs",
+      "quantity": "10",
+      "unit_price": "334.75",
+      "line_total": "3347.50"
+    },
+    {
+      "description": "Managed Kubernetes Cluster Nodes",
+      "quantity": "1",
+      "unit_price": "269.00",
+      "line_total": "269.00"
+    },
+    {
+      "description": "Automated ETL Pipeline Maintenance",
+      "quantity": "5",
+      "unit_price": "549.95",
+      "line_total": "2749.75"
+    }
+  ],
+  "math_invariant_passed": true
+}

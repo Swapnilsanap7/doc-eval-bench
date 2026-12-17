@@ -1,0 +1,67 @@
+{
+  "vendor_name": "Pacific Rim Semiconductors",
+  "invoice_number": "INV-2026-T202-206",
+  "invoice_date": "2026-03-19",
+  "currency": "USD",
+  "subtotal": "16451.40",
+  "discount_amount": "0.00",
+  "tax_amount": "987.08",
+  "grand_total": "17438.48",
+  "line_items": [
+    {
+      "description": "Freight Pallet Handling & Customs",
+      "quantity": "8",
+      "unit_price": "154.75",
+      "line_total": "1238.00"
+    },
+    {
+      "description": "Enterprise SAML SSO Integration",
+      "quantity": "12",
+      "unit_price": "350.75",
+      "line_total": "4209.00"
+    },
+    {
+      "description": "Automated ETL Pipeline Maintenance",
+      "quantity": "4",
+      "unit_price": "511.50",
+      "line_total": "2046.00"
+    },
+    {
+      "description": "GPU Inference Compute Allocation",
+      "quantity": "5",
+      "unit_price": "560.95",
+      "line_total": "2804.75"
+    },
+    {
+      "description": "On-Site Hardware Commissioning",
+      "quantity": "4",
+      "unit_price": "254.95",
+      "line_total": "1019.80"
+    },
+    {
+      "description": "Annual Security & SOC2 Audit Support",
+      "quantity": "5",
+      "unit_price": "284.00",
+      "line_total": "1420.00"
+    },
+    {
+      "description": "Cross-Region Replication Bandwidth",
+      "quantity": "3",
+      "unit_price": "308.95",
+      "line_total": "926.85"
+    },
+    {
+      "description": "Dedicated Technical Account Manager",
+      "quantity": "12",
+      "unit_price": "215.00",
+      "line_total": "2580.00"
+    },
+    {
+      "description": "Precision CNC Aluminum Enclosure",
+      "quantity": "1",
+      "unit_price": "207.00",
+      "line_total": "207.00"
+    }
+  ],
+  "math_invariant_passed": true
+}

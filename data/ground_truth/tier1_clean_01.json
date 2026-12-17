@@ -1,0 +1,31 @@
+{
+  "vendor_name": "Meridian Data Infrastructure Corp.",
+  "invoice_number": "INV-2026-T101-595",
+  "invoice_date": "2026-03-26",
+  "currency": "USD",
+  "subtotal": "5461.50",
+  "discount_amount": "0.00",
+  "tax_amount": "464.23",
+  "grand_total": "5925.73",
+  "line_items": [
+    {
+      "description": "High-Throughput Object Storage Tier",
+      "quantity": "10",
+      "unit_price": "174.75",
+      "line_total": "1747.50"
+    },
+    {
+      "description": "On-Site Hardware Commissioning",
+      "quantity": "4",
+      "unit_price": "662.75",
+      "line_total": "2651.00"
+    },
+    {
+      "description": "Custom Firmware Validation Suite",
+      "quantity": "4",
+      "unit_price": "265.75",
+      "line_total": "1063.00"
+    }
+  ],
+  "math_invariant_passed": true
+}

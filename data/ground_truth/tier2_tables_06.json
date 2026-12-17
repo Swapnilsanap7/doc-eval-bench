@@ -1,0 +1,67 @@
+{
+  "vendor_name": "Helios Precision Manufacturing",
+  "invoice_number": "INV-2026-T206-445",
+  "invoice_date": "2026-04-10",
+  "currency": "USD",
+  "subtotal": "19061.50",
+  "discount_amount": "0.00",
+  "tax_amount": "1524.92",
+  "grand_total": "20586.42",
+  "line_items": [
+    {
+      "description": "Annual Security & SOC2 Audit Support",
+      "quantity": "1",
+      "unit_price": "569.25",
+      "line_total": "569.25"
+    },
+    {
+      "description": "Freight Pallet Handling & Customs",
+      "quantity": "1",
+      "unit_price": "431.00",
+      "line_total": "431.00"
+    },
+    {
+      "description": "GPU Inference Compute Allocation",
+      "quantity": "5",
+      "unit_price": "528.75",
+      "line_total": "2643.75"
+    },
+    {
+      "description": "Enterprise SAML SSO Integration",
+      "quantity": "12",
+      "unit_price": "610.25",
+      "line_total": "7323.00"
+    },
+    {
+      "description": "Automated ETL Pipeline Maintenance",
+      "quantity": "1",
+      "unit_price": "487.50",
+      "line_total": "487.50"
+    },
+    {
+      "description": "On-Site Hardware Commissioning",
+      "quantity": "10",
+      "unit_price": "300.00",
+      "line_total": "3000.00"
+    },
+    {
+      "description": "Precision CNC Aluminum Enclosure",
+      "quantity": "4",
+      "unit_price": "150.75",
+      "line_total": "603.00"
+    },
+    {
+      "description": "Dedicated Technical Account Manager",
+      "quantity": "8",
+      "unit_price": "346.25",
+      "line_total": "2770.00"
+    },
+    {
+      "description": "Managed Kubernetes Cluster Nodes",
+      "quantity": "2",
+      "unit_price": "617.00",
+      "line_total": "1234.00"
+    }
+  ],
+  "math_invariant_passed": true
+}

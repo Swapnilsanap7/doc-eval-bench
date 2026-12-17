@@ -1,0 +1,37 @@
+{
+  "vendor_name": "Boreal Robotics & Sensors Inc.",
+  "invoice_number": "INV-2026-T106-330",
+  "invoice_date": "2026-10-06",
+  "currency": "USD",
+  "subtotal": "13406.00",
+  "discount_amount": "0.00",
+  "tax_amount": "804.36",
+  "grand_total": "14210.36",
+  "line_items": [
+    {
+      "description": "Annual Security & SOC2 Audit Support",
+      "quantity": "12",
+      "unit_price": "410.50",
+      "line_total": "4926.00"
+    },
+    {
+      "description": "Dedicated Technical Account Manager",
+      "quantity": "10",
+      "unit_price": "355.50",
+      "line_total": "3555.00"
+    },
+    {
+      "description": "GPU Inference Compute Allocation",
+      "quantity": "5",
+      "unit_price": "80.00",
+      "line_total": "400.00"
+    },
+    {
+      "description": "Automated ETL Pipeline Maintenance",
+      "quantity": "10",
+      "unit_price": "452.50",
+      "line_total": "4525.00"
+    }
+  ],
+  "math_invariant_passed": true
+}

@@ -1,0 +1,61 @@
+{
+  "vendor_name": "Thames Valley BioLabs Ltd.",
+  "invoice_number": "INV-2026-T201-183",
+  "invoice_date": "2026-06-01",
+  "currency": "USD",
+  "subtotal": "17884.25",
+  "discount_amount": "0.00",
+  "tax_amount": "1430.74",
+  "grand_total": "19314.99",
+  "line_items": [
+    {
+      "description": "Optical Inspection Camera Module",
+      "quantity": "5",
+      "unit_price": "589.50",
+      "line_total": "2947.50"
+    },
+    {
+      "description": "Managed Kubernetes Cluster Nodes",
+      "quantity": "2",
+      "unit_price": "618.00",
+      "line_total": "1236.00"
+    },
+    {
+      "description": "Freight Pallet Handling & Customs",
+      "quantity": "1",
+      "unit_price": "576.25",
+      "line_total": "576.25"
+    },
+    {
+      "description": "Dedicated Technical Account Manager",
+      "quantity": "12",
+      "unit_price": "389.25",
+      "line_total": "4671.00"
+    },
+    {
+      "description": "Cross-Region Replication Bandwidth",
+      "quantity": "2",
+      "unit_price": "182.00",
+      "line_total": "364.00"
+    },
+    {
+      "description": "Enterprise SAML SSO Integration",
+      "quantity": "10",
+      "unit_price": "515.00",
+      "line_total": "5150.00"
+    },
+    {
+      "description": "Annual Security & SOC2 Audit Support",
+      "quantity": "5",
+      "unit_price": "459.95",
+      "line_total": "2299.75"
+    },
+    {
+      "description": "Precision CNC Aluminum Enclosure",
+      "quantity": "1",
+      "unit_price": "639.75",
+      "line_total": "639.75"
+    }
+  ],
+  "math_invariant_passed": true
+}

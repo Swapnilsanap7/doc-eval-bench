@@ -1,0 +1,31 @@
+{
+  "vendor_name": "Alpenwerk Analytics GmbH",
+  "invoice_number": "INV-2026-T307-838",
+  "invoice_date": "2026-01-16",
+  "currency": "USD",
+  "subtotal": "5692.00",
+  "discount_amount": "0.00",
+  "tax_amount": "483.82",
+  "grand_total": "6175.82",
+  "line_items": [
+    {
+      "description": "Cross-Region Replication Bandwidth",
+      "quantity": "5",
+      "unit_price": "386.25",
+      "line_total": "1931.25"
+    },
+    {
+      "description": "High-Throughput Object Storage Tier",
+      "quantity": "2",
+      "unit_price": "246.00",
+      "line_total": "492.00"
+    },
+    {
+      "description": "Managed Kubernetes Cluster Nodes",
+      "quantity": "5",
+      "unit_price": "653.75",
+      "line_total": "3268.75"
+    }
+  ],
+  "math_invariant_passed": true
+}

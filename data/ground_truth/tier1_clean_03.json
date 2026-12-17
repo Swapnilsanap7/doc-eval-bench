@@ -1,0 +1,37 @@
+{
+  "vendor_name": "Alpenwerk Analytics GmbH",
+  "invoice_number": "INV-2026-T103-401",
+  "invoice_date": "2026-09-16",
+  "currency": "USD",
+  "subtotal": "13181.75",
+  "discount_amount": "0.00",
+  "tax_amount": "1120.45",
+  "grand_total": "14302.20",
+  "line_items": [
+    {
+      "description": "Custom Firmware Validation Suite",
+      "quantity": "12",
+      "unit_price": "457.25",
+      "line_total": "5487.00"
+    },
+    {
+      "description": "Automated ETL Pipeline Maintenance",
+      "quantity": "8",
+      "unit_price": "587.00",
+      "line_total": "4696.00"
+    },
+    {
+      "description": "Optical Inspection Camera Module",
+      "quantity": "5",
+      "unit_price": "288.75",
+      "line_total": "1443.75"
+    },
+    {
+      "description": "On-Site Hardware Commissioning",
+      "quantity": "4",
+      "unit_price": "388.75",
+      "line_total": "1555.00"
+    }
+  ],
+  "math_invariant_passed": true
+}

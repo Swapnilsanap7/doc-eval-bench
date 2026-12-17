@@ -1,0 +1,43 @@
+{
+  "vendor_name": "Meridian Data Infrastructure Corp.",
+  "invoice_number": "INV-2026-T305-582",
+  "invoice_date": "2026-03-06",
+  "currency": "USD",
+  "subtotal": "6035.75",
+  "discount_amount": "0.00",
+  "tax_amount": "513.04",
+  "grand_total": "6548.79",
+  "line_items": [
+    {
+      "description": "Dedicated Technical Account Manager",
+      "quantity": "5",
+      "unit_price": "263.95",
+      "line_total": "1319.75"
+    },
+    {
+      "description": "Optical Inspection Camera Module",
+      "quantity": "5",
+      "unit_price": "281.25",
+      "line_total": "1406.25"
+    },
+    {
+      "description": "Thermal Sensor Calibration Kit",
+      "quantity": "5",
+      "unit_price": "169.75",
+      "line_total": "848.75"
+    },
+    {
+      "description": "Freight Pallet Handling & Customs",
+      "quantity": "8",
+      "unit_price": "258.25",
+      "line_total": "2066.00"
+    },
+    {
+      "description": "On-Site Hardware Commissioning",
+      "quantity": "5",
+      "unit_price": "79.00",
+      "line_total": "395.00"
+    }
+  ],
+  "math_invariant_passed": true
+}

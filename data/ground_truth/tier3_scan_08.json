@@ -1,0 +1,43 @@
+{
+  "vendor_name": "Thames Valley BioLabs Ltd.",
+  "invoice_number": "INV-2026-T308-559",
+  "invoice_date": "2026-01-23",
+  "currency": "USD",
+  "subtotal": "17072.50",
+  "discount_amount": "0.00",
+  "tax_amount": "1024.35",
+  "grand_total": "18096.85",
+  "line_items": [
+    {
+      "description": "On-Site Hardware Commissioning",
+      "quantity": "8",
+      "unit_price": "446.25",
+      "line_total": "3570.00"
+    },
+    {
+      "description": "Dedicated Technical Account Manager",
+      "quantity": "4",
+      "unit_price": "331.50",
+      "line_total": "1326.00"
+    },
+    {
+      "description": "GPU Inference Compute Allocation",
+      "quantity": "10",
+      "unit_price": "605.25",
+      "line_total": "6052.50"
+    },
+    {
+      "description": "Automated ETL Pipeline Maintenance",
+      "quantity": "10",
+      "unit_price": "583.00",
+      "line_total": "5830.00"
+    },
+    {
+      "description": "Custom Firmware Validation Suite",
+      "quantity": "1",
+      "unit_price": "294.00",
+      "line_total": "294.00"
+    }
+  ],
+  "math_invariant_passed": true
+}

@@ -1,0 +1,37 @@
+{
+  "vendor_name": "Thames Valley BioLabs Ltd.",
+  "invoice_number": "INV-2026-T104-194",
+  "invoice_date": "2026-06-03",
+  "currency": "USD",
+  "subtotal": "13500.90",
+  "discount_amount": "0.00",
+  "tax_amount": "810.05",
+  "grand_total": "14310.95",
+  "line_items": [
+    {
+      "description": "Annual Security & SOC2 Audit Support",
+      "quantity": "12",
+      "unit_price": "450.50",
+      "line_total": "5406.00"
+    },
+    {
+      "description": "Managed Kubernetes Cluster Nodes",
+      "quantity": "8",
+      "unit_price": "237.75",
+      "line_total": "1902.00"
+    },
+    {
+      "description": "On-Site Hardware Commissioning",
+      "quantity": "12",
+      "unit_price": "480.25",
+      "line_total": "5763.00"
+    },
+    {
+      "description": "Dedicated Technical Account Manager",
+      "quantity": "2",
+      "unit_price": "214.95",
+      "line_total": "429.90"
+    }
+  ],
+  "math_invariant_passed": true
+}

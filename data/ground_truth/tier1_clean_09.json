@@ -1,0 +1,43 @@
+{
+  "vendor_name": "Helios Precision Manufacturing",
+  "invoice_number": "INV-2026-T109-725",
+  "invoice_date": "2026-05-18",
+  "currency": "USD",
+  "subtotal": "11726.95",
+  "discount_amount": "0.00",
+  "tax_amount": "703.62",
+  "grand_total": "12430.57",
+  "line_items": [
+    {
+      "description": "Freight Pallet Handling & Customs",
+      "quantity": "3",
+      "unit_price": "468.95",
+      "line_total": "1406.85"
+    },
+    {
+      "description": "Automated ETL Pipeline Maintenance",
+      "quantity": "12",
+      "unit_price": "150.75",
+      "line_total": "1809.00"
+    },
+    {
+      "description": "Enterprise SAML SSO Integration",
+      "quantity": "8",
+      "unit_price": "652.95",
+      "line_total": "5223.60"
+    },
+    {
+      "description": "High-Throughput Object Storage Tier",
+      "quantity": "3",
+      "unit_price": "144.25",
+      "line_total": "432.75"
+    },
+    {
+      "description": "Custom Firmware Validation Suite",
+      "quantity": "5",
+      "unit_price": "570.95",
+      "line_total": "2854.75"
+    }
+  ],
+  "math_invariant_passed": true
+}

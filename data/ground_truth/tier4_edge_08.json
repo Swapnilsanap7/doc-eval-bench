@@ -1,0 +1,31 @@
+{
+  "vendor_name": "Northstar Cloud Systems Inc.",
+  "invoice_number": "INV-2026-T408-724",
+  "invoice_date": "2026-05-07",
+  "currency": "EUR",
+  "subtotal": "6885.50",
+  "discount_amount": "344.28",
+  "tax_amount": "556.00",
+  "grand_total": "7097.22",
+  "line_items": [
+    {
+      "description": "Enterprise SAML SSO Integration",
+      "quantity": "4",
+      "unit_price": "539.50",
+      "line_total": "2158.00"
+    },
+    {
+      "description": "Thermal Sensor Calibration Kit",
+      "quantity": "5",
+      "unit_price": "495.25",
+      "line_total": "2476.25"
+    },
+    {
+      "description": "Optical Inspection Camera Module",
+      "quantity": "5",
+      "unit_price": "450.25",
+      "line_total": "2251.25"
+    }
+  ],
+  "math_invariant_passed": true
+}

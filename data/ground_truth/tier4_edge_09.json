@@ -1,0 +1,31 @@
+{
+  "vendor_name": "Vanguard Logistics & Freight Ltd.",
+  "invoice_number": "INV-2026-T409-147",
+  "invoice_date": "2026-06-02",
+  "currency": "GBP",
+  "subtotal": "4027.90",
+  "discount_amount": "0.00",
+  "tax_amount": "0.00",
+  "grand_total": "4027.90",
+  "line_items": [
+    {
+      "description": "Custom Firmware Validation Suite",
+      "quantity": "4",
+      "unit_price": "67.25",
+      "line_total": "269.00"
+    },
+    {
+      "description": "Enterprise SAML SSO Integration",
+      "quantity": "2",
+      "unit_price": "680.95",
+      "line_total": "1361.90"
+    },
+    {
+      "description": "Thermal Sensor Calibration Kit",
+      "quantity": "4",
+      "unit_price": "599.25",
+      "line_total": "2397.00"
+    }
+  ],
+  "math_invariant_passed": true
+}

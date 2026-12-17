@@ -1,0 +1,37 @@
+{
+  "vendor_name": "Boreal Robotics & Sensors Inc.",
+  "invoice_number": "INV-2026-T407-244",
+  "invoice_date": "2026-10-03",
+  "currency": "JPY",
+  "subtotal": "535366.00",
+  "discount_amount": "26768.30",
+  "tax_amount": "50859.77",
+  "grand_total": "559457.47",
+  "line_items": [
+    {
+      "description": "On-Site Hardware Commissioning",
+      "quantity": "9",
+      "unit_price": "15876",
+      "line_total": "142884.00"
+    },
+    {
+      "description": "Cross-Region Replication Bandwidth",
+      "quantity": "8",
+      "unit_price": "32839",
+      "line_total": "262712.00"
+    },
+    {
+      "description": "GPU Inference Compute Allocation",
+      "quantity": "5",
+      "unit_price": "14702",
+      "line_total": "73510.00"
+    },
+    {
+      "description": "Custom Firmware Validation Suite",
+      "quantity": "5",
+      "unit_price": "11252",
+      "line_total": "56260.00"
+    }
+  ],
+  "math_invariant_passed": true
+}

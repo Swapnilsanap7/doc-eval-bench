@@ -1,0 +1,43 @@
+{
+  "vendor_name": "Northstar Cloud Systems Inc.",
+  "invoice_number": "INV-2026-T107-238",
+  "invoice_date": "2026-07-31",
+  "currency": "USD",
+  "subtotal": "2486.00",
+  "discount_amount": "0.00",
+  "tax_amount": "198.88",
+  "grand_total": "2684.88",
+  "line_items": [
+    {
+      "description": "Precision CNC Aluminum Enclosure",
+      "quantity": "2",
+      "unit_price": "269.25",
+      "line_total": "538.50"
+    },
+    {
+      "description": "Custom Firmware Validation Suite",
+      "quantity": "1",
+      "unit_price": "160.25",
+      "line_total": "160.25"
+    },
+    {
+      "description": "Cross-Region Replication Bandwidth",
+      "quantity": "1",
+      "unit_price": "583.00",
+      "line_total": "583.00"
+    },
+    {
+      "description": "Automated ETL Pipeline Maintenance",
+      "quantity": "8",
+      "unit_price": "65.50",
+      "line_total": "524.00"
+    },
+    {
+      "description": "Thermal Sensor Calibration Kit",
+      "quantity": "1",
+      "unit_price": "680.25",
+      "line_total": "680.25"
+    }
+  ],
+  "math_invariant_passed": true
+}

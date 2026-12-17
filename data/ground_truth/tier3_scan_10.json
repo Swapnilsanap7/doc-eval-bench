@@ -1,0 +1,37 @@
+{
+  "vendor_name": "Boreal Robotics & Sensors Inc.",
+  "invoice_number": "INV-2026-T310-699",
+  "invoice_date": "2026-07-24",
+  "currency": "USD",
+  "subtotal": "18221.65",
+  "discount_amount": "0.00",
+  "tax_amount": "1093.30",
+  "grand_total": "19314.95",
+  "line_items": [
+    {
+      "description": "Automated ETL Pipeline Maintenance",
+      "quantity": "12",
+      "unit_price": "559.95",
+      "line_total": "6719.40"
+    },
+    {
+      "description": "Dedicated Technical Account Manager",
+      "quantity": "12",
+      "unit_price": "437.00",
+      "line_total": "5244.00"
+    },
+    {
+      "description": "GPU Inference Compute Allocation",
+      "quantity": "3",
+      "unit_price": "182.75",
+      "line_total": "548.25"
+    },
+    {
+      "description": "Thermal Sensor Calibration Kit",
+      "quantity": "10",
+      "unit_price": "571.00",
+      "line_total": "5710.00"
+    }
+  ],
+  "math_invariant_passed": true
+}

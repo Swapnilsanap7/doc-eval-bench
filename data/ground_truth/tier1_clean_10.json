@@ -1,0 +1,31 @@
+{
+  "vendor_name": "Kestrel Security Advisory LLC",
+  "invoice_number": "INV-2026-T110-688",
+  "invoice_date": "2026-03-24",
+  "currency": "USD",
+  "subtotal": "6158.75",
+  "discount_amount": "0.00",
+  "tax_amount": "523.49",
+  "grand_total": "6682.24",
+  "line_items": [
+    {
+      "description": "Precision CNC Aluminum Enclosure",
+      "quantity": "10",
+      "unit_price": "379.25",
+      "line_total": "3792.50"
+    },
+    {
+      "description": "Thermal Sensor Calibration Kit",
+      "quantity": "5",
+      "unit_price": "257.95",
+      "line_total": "1289.75"
+    },
+    {
+      "description": "Optical Inspection Camera Module",
+      "quantity": "2",
+      "unit_price": "538.25",
+      "line_total": "1076.50"
+    }
+  ],
+  "math_invariant_passed": true
+}

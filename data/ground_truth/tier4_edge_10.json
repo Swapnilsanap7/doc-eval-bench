@@ -1,0 +1,37 @@
+{
+  "vendor_name": "Helios Precision Manufacturing",
+  "invoice_number": "INV-2026-T410-490",
+  "invoice_date": "2026-07-06",
+  "currency": "CAD",
+  "subtotal": "2288.40",
+  "discount_amount": "114.42",
+  "tax_amount": "130.44",
+  "grand_total": "2304.42",
+  "line_items": [
+    {
+      "description": "Dedicated Technical Account Manager",
+      "quantity": "2",
+      "unit_price": "68.50",
+      "line_total": "137.00"
+    },
+    {
+      "description": "Optical Inspection Camera Module",
+      "quantity": "1",
+      "unit_price": "521.50",
+      "line_total": "521.50"
+    },
+    {
+      "description": "Custom Firmware Validation Suite",
+      "quantity": "2",
+      "unit_price": "596.95",
+      "line_total": "1193.90"
+    },
+    {
+      "description": "GPU Inference Compute Allocation",
+      "quantity": "2",
+      "unit_price": "218.00",
+      "line_total": "436.00"
+    }
+  ],
+  "math_invariant_passed": true
+}

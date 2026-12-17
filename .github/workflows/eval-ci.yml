@@ -1,0 +1,53 @@
+name: Eval Regression Gate
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+jobs:
+  eval-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v4
+        with:
+          python-version: "3.12"
+          enable-cache: true
+
+      - name: Install dependencies
+        run: uv sync
+
+      - name: Validate golden dataset
+        run: uv run bench validate-dataset
+
+      - name: Run unit and integration tests
+        run: uv run pytest -v
+
+      - name: Run canary CI regression gate (offline-sim)
+        run: >
+          uv run bench run
+          --pipelines docling_flash
+          --subset canary
+          --passes 1
+          --mode offline-sim
+          --out results/ci_canary.jsonl
+          --fail-under-f1 0.90
+          --fail-under-schema 0.98
+
+      - name: Run live canary gate (when GEMINI_API_KEY is configured)
+        if: ${{ secrets.GEMINI_API_KEY != '' }}
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: >
+          uv run bench run
+          --pipelines docling_flash
+          --subset canary
+          --passes 1
+          --mode live
+          --out results/ci_canary_live.jsonl
+          --fail-under-f1 0.90
+          --fail-under-schema 0.98

@@ -1,0 +1,31 @@
+{
+  "vendor_name": "Meridian Data Infrastructure Corp.",
+  "invoice_number": "INV-2026-T402-310",
+  "invoice_date": "2026-08-31",
+  "currency": "GBP",
+  "subtotal": "5870.00",
+  "discount_amount": "293.50",
+  "tax_amount": "557.65",
+  "grand_total": "6134.15",
+  "line_items": [
+    {
+      "description": "Annual Security & SOC2 Audit Support",
+      "quantity": "8",
+      "unit_price": "408.50",
+      "line_total": "3268.00"
+    },
+    {
+      "description": "Cross-Region Replication Bandwidth",
+      "quantity": "4",
+      "unit_price": "64.00",
+      "line_total": "256.00"
+    },
+    {
+      "description": "Enterprise SAML SSO Integration",
+      "quantity": "8",
+      "unit_price": "293.25",
+      "line_total": "2346.00"
+    }
+  ],
+  "math_invariant_passed": true
+}

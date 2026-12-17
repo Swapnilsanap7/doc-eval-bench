@@ -1,0 +1,37 @@
+{
+  "vendor_name": "Pacific Rim Semiconductors",
+  "invoice_number": "INV-2026-T105-387",
+  "invoice_date": "2026-06-11",
+  "currency": "USD",
+  "subtotal": "9278.00",
+  "discount_amount": "0.00",
+  "tax_amount": "556.68",
+  "grand_total": "9834.68",
+  "line_items": [
+    {
+      "description": "Thermal Sensor Calibration Kit",
+      "quantity": "5",
+      "unit_price": "106.25",
+      "line_total": "531.25"
+    },
+    {
+      "description": "Custom Firmware Validation Suite",
+      "quantity": "1",
+      "unit_price": "576.25",
+      "line_total": "576.25"
+    },
+    {
+      "description": "Freight Pallet Handling & Customs",
+      "quantity": "10",
+      "unit_price": "665.75",
+      "line_total": "6657.50"
+    },
+    {
+      "description": "Annual Security & SOC2 Audit Support",
+      "quantity": "4",
+      "unit_price": "378.25",
+      "line_total": "1513.00"
+    }
+  ],
+  "math_invariant_passed": true
+}

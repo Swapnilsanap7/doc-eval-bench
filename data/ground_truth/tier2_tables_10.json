@@ -1,0 +1,55 @@
+{
+  "vendor_name": "Alpenwerk Analytics GmbH",
+  "invoice_number": "INV-2026-T210-784",
+  "invoice_date": "2026-09-04",
+  "currency": "USD",
+  "subtotal": "12974.75",
+  "discount_amount": "0.00",
+  "tax_amount": "778.48",
+  "grand_total": "13753.23",
+  "line_items": [
+    {
+      "description": "Enterprise SAML SSO Integration",
+      "quantity": "5",
+      "unit_price": "325.75",
+      "line_total": "1628.75"
+    },
+    {
+      "description": "Automated ETL Pipeline Maintenance",
+      "quantity": "3",
+      "unit_price": "277.95",
+      "line_total": "833.85"
+    },
+    {
+      "description": "Optical Inspection Camera Module",
+      "quantity": "12",
+      "unit_price": "168.95",
+      "line_total": "2027.40"
+    },
+    {
+      "description": "Custom Firmware Validation Suite",
+      "quantity": "1",
+      "unit_price": "264.75",
+      "line_total": "264.75"
+    },
+    {
+      "description": "Annual Security & SOC2 Audit Support",
+      "quantity": "3",
+      "unit_price": "486.00",
+      "line_total": "1458.00"
+    },
+    {
+      "description": "Freight Pallet Handling & Customs",
+      "quantity": "8",
+      "unit_price": "147.75",
+      "line_total": "1182.00"
+    },
+    {
+      "description": "Cross-Region Replication Bandwidth",
+      "quantity": "12",
+      "unit_price": "465.00",
+      "line_total": "5580.00"
+    }
+  ],
+  "math_invariant_passed": true
+}

@@ -1,0 +1,31 @@
+{
+  "vendor_name": "Pacific Rim Semiconductors",
+  "invoice_number": "INV-2026-T406-231",
+  "invoice_date": "2026-03-21",
+  "currency": "SGD",
+  "subtotal": "3431.25",
+  "discount_amount": "0.00",
+  "tax_amount": "0.00",
+  "grand_total": "3431.25",
+  "line_items": [
+    {
+      "description": "High-Throughput Object Storage Tier",
+      "quantity": "8",
+      "unit_price": "108.75",
+      "line_total": "870.00"
+    },
+    {
+      "description": "Annual Security & SOC2 Audit Support",
+      "quantity": "5",
+      "unit_price": "427.00",
+      "line_total": "2135.00"
+    },
+    {
+      "description": "On-Site Hardware Commissioning",
+      "quantity": "5",
+      "unit_price": "85.25",
+      "line_total": "426.25"
+    }
+  ],
+  "math_invariant_passed": true
+}

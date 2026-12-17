@@ -1,0 +1,37 @@
+{
+  "vendor_name": "Solstice Industrial Supply Co.",
+  "invoice_number": "INV-2026-T306-278",
+  "invoice_date": "2026-08-04",
+  "currency": "USD",
+  "subtotal": "7851.00",
+  "discount_amount": "0.00",
+  "tax_amount": "628.08",
+  "grand_total": "8479.08",
+  "line_items": [
+    {
+      "description": "Automated ETL Pipeline Maintenance",
+      "quantity": "3",
+      "unit_price": "273.25",
+      "line_total": "819.75"
+    },
+    {
+      "description": "Thermal Sensor Calibration Kit",
+      "quantity": "10",
+      "unit_price": "532.25",
+      "line_total": "5322.50"
+    },
+    {
+      "description": "Optical Inspection Camera Module",
+      "quantity": "2",
+      "unit_price": "656.00",
+      "line_total": "1312.00"
+    },
+    {
+      "description": "Managed Kubernetes Cluster Nodes",
+      "quantity": "3",
+      "unit_price": "132.25",
+      "line_total": "396.75"
+    }
+  ],
+  "math_invariant_passed": true
+}
