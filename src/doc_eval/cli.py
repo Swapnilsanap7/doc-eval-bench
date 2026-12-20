@@ -125,6 +125,7 @@ def run_cmd(
     export_web: Optional[Path] = typer.Option(None, "--export-web", help="Optional path for dashboard results.json"),
     fail_under_f1: Optional[float] = typer.Option(None, "--fail-under-f1", help="CI gate: minimum Line-Item F1 (0..1)"),
     fail_under_schema: Optional[float] = typer.Option(None, "--fail-under-schema", help="CI gate: minimum Schema Valid rate (0..1)"),
+    model: Optional[str] = typer.Option(None, "--model", help="Override model id for selected pipeline(s), e.g. liquid/lfm-3-1.7b:free"),
 ) -> None:
     """Run multi-pipeline benchmark, persist SQLite + JSONL, and enforce optional CI gates."""
     try:
@@ -135,6 +136,7 @@ def run_cmd(
             mode=mode,
             concurrency=concurrency,
             show_progress=True,
+            model_id=model,
         )
     except Exception as exc:  # noqa: BLE001
         console.print(f"[red]Benchmark run failed:[/red] {exc}")
