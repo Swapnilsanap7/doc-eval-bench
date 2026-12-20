@@ -150,6 +150,14 @@ Schema-valid: 100% (66.7% first attempt, rest via repair retry). Math invariant:
 
 Live dashboard: https://doc-eval-bench.vercel.app
 
+> **Free live run with OpenRouter:** set only `OPENROUTER_API_KEY` in `.env` and run
+> `uv run bench run --pipelines pymupdf_mini,docling_flash --subset canary --passes 1 --mode live`.
+> Text pipelines default to `liquid/lfm-3-1.7b:free`; override any pipeline model with `--model <id>`.
+> Live calls use 60-90s timeouts with exponential backoff on rate limits. Note OpenRouter's
+> free tier has a daily request cap, so a full 40-doc x 4-pipeline live run may need credits
+> or splitting across days.
+
+
 ---
 
 ## What Failed and Why (Empirical Post-Mortem)
