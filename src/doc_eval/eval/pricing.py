@@ -27,6 +27,8 @@ def estimate_image_tokens(width: int, height: int, pages: int = 1) -> int:
 
 def estimate_cost_usd(model_id: str, input_tokens: int, output_tokens: int) -> float:
     """Compute USD cost for a single extraction call from token counts."""
+    if model_id.endswith(":free"):
+        return 0.0
     rates = MODEL_PRICING_PER_1M_USD.get(model_id, {"input": 0.50, "output": 1.50})
     in_cost = (max(0, input_tokens) / 1_000_000.0) * rates["input"]
     out_cost = (max(0, output_tokens) / 1_000_000.0) * rates["output"]

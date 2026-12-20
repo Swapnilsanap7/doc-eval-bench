@@ -106,7 +106,7 @@ export function DashboardClient({ data }: DashboardClientProps) {
                   : "border-white/[0.08] bg-[#141619] text-[#9ca3af] hover:text-[#f3f4f6]"
               }`}
             >
-              All tiers (40)
+              All tiers ({data.dataset.total_docs})
             </button>
             {data.dataset.tiers.map((t) => (
               <button

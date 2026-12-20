@@ -131,6 +131,23 @@ Generated programmatically via `bench report results/latest.jsonl --markdown-out
 > uv run bench run --pipelines all --passes 3 --mode live --out results/live.jsonl --export-web dashboard/public/results.json
 > ```
 
+
+### Live results (20 Dec 2026)
+
+Real API run, not simulation: 12 canary documents (3 per tier), `pymupdf_mini` pipeline, `liquid/lfm-3-1.7b:free` via OpenRouter, 4 parallel workers. Raw records: `results/live-canary.jsonl`.
+
+| Tier | Documents | Line-Item F1 |
+|---|---:|---:|
+| 1 — Clean digital | 3 | 100.0% |
+| 2 — Complex tables | 3 | 100.0% |
+| 3 — Degraded scans | 3 | 0.0% (no text layer; use a VLM pipeline) |
+| 4 — Edge cases | 3 | 100.0% |
+| **Overall** | **12** | **75.0%** |
+
+Schema-valid: 100% (66.7% first attempt, rest via repair retry). Math invariant: 100%. Cost: $0.00 (free model). Median latency ~15.6s/doc, p95 ~40.6s on the free tier.
+
+![doc-eval-bench dashboard showing live results](docs/dashboard-live.png)
+
 ---
 
 ## What Failed and Why (Empirical Post-Mortem)

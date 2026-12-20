@@ -43,7 +43,7 @@ export function LeaderboardTable({
           </h2>
           <p className="text-xs text-[#9ca3af]">
             {activeTier === "all"
-              ? "Aggregated across all 40 documents and 3 passes"
+              ? "Aggregated across all documents in this run"
               : `Filtered to Tier ${activeTier} documents`}
           </p>
         </div>
