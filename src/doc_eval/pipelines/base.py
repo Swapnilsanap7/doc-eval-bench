@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import json
+import os
+import random
 import re
 import time
 from abc import ABC, abstractmethod
@@ -27,6 +29,38 @@ EXTRACTION_SYSTEM_PROMPT = (
     "3-letter ISO-4217 code (e.g., USD, EUR, GBP), and ensure line_items[].line_total reconciles "
     "with subtotal, discount_amount, tax_amount, and grand_total."
 )
+
+
+OPENROUTER_BASE_URL = "https://openrouter.ai/api/v1"
+# Fast, free defaults so anyone with only an OpenRouter key can run live mode.
+OPENROUTER_TEXT_MODEL = "liquid/lfm-3-1.7b:free"
+OPENROUTER_VISION_MODEL = "nvidia/nemotron-3.5-super-vl:free"
+
+
+def openrouter_key() -> Optional[str]:
+    return os.environ.get("OPENROUTER_API_KEY") or None
+
+
+def call_with_backoff(fn, *, max_attempts: int = 4, base_delay: float = 2.0):
+    """Call fn(), retrying rate limits / transient failures with exponential backoff.
+
+    Retries on HTTP 429/5xx and timeout/connection errors. Other errors
+    (bad model, auth, validation) fail fast.
+    """
+    delay = base_delay
+    for attempt in range(1, max_attempts + 1):
+        try:
+            return fn()
+        except Exception as exc:  # noqa: BLE001
+            status = getattr(exc, "status_code", None)
+            text = str(exc).lower()
+            retryable = status in (408, 409, 425, 429, 500, 502, 503, 504) or any(
+                k in text for k in ("rate limit", "429", "timeout", "timed out", "connection")
+            )
+            if not retryable or attempt == max_attempts:
+                raise
+            time.sleep(delay + random.uniform(0, 0.5))
+            delay *= 2
 
 
 @dataclass
