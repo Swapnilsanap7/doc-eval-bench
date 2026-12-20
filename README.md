@@ -146,7 +146,7 @@ Real API run, not simulation: 12 canary documents (3 per tier), `pymupdf_mini` p
 
 Schema-valid: 100% (66.7% first attempt, rest via repair retry). Math invariant: 100%. Cost: $0.00 (free model). Median latency ~15.6s/doc, p95 ~40.6s on the free tier.
 
-![doc-eval-bench dashboard showing live results](docs/dashboard-live.png)
+![doc-eval-bench dashboard showing live results](docs/dashboard-live.svg)
 
 ---
 
