@@ -62,9 +62,10 @@ def run_benchmark_sync(
     concurrency: int = 4,
     show_progress: bool = True,
     manifest_path: Path = DEFAULT_MANIFEST,
+    model_id: str | None = None,
 ) -> Dict[str, Any]:
     """Execute multi-pass benchmark across selected pipelines using native ThreadPoolExecutor."""
-    pipelines = resolve_pipelines(pipeline_spec)
+    pipelines = resolve_pipelines(pipeline_spec, model_id=model_id)
     resolved_mode = resolve_execution_mode(pipelines, mode)
     docs = load_manifest(subset=subset, manifest_path=manifest_path)
 
