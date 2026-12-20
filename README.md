@@ -148,6 +148,8 @@ Schema-valid: 100% (66.7% first attempt, rest via repair retry). Math invariant:
 
 ![doc-eval-bench dashboard showing live results](docs/dashboard-live.svg)
 
+Live dashboard: https://doc-eval-bench.vercel.app
+
 ---
 
 ## What Failed and Why (Empirical Post-Mortem)
