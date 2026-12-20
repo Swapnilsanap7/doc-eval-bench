@@ -11,7 +11,16 @@ import pdfplumber
 from google import genai
 from google.genai import types
 
-from doc_eval.pipelines.base import BasePipeline, EXTRACTION_SYSTEM_PROMPT
+from openai import OpenAI
+
+from doc_eval.pipelines.base import (
+    BasePipeline,
+    EXTRACTION_SYSTEM_PROMPT,
+    OPENROUTER_BASE_URL,
+    OPENROUTER_TEXT_MODEL,
+    call_with_backoff,
+    openrouter_key,
+)
 from doc_eval.schemas import InvoiceExtraction
 
 
@@ -60,8 +69,13 @@ class DoclingFlashPipeline(BasePipeline):
     default_model = "gemini-2.5-flash"
     paradigm = "Layout-Aware Parser + Fast LLM"
 
+    def __init__(self, model_id: Optional[str] = None) -> None:
+        if not model_id and openrouter_key() and not (os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")):
+            model_id = os.environ.get("DOC_EVAL_DOCLING_MODEL") or OPENROUTER_TEXT_MODEL
+        super().__init__(model_id)
+
     def has_live_credentials(self) -> bool:
-        return bool(os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY"))
+        return bool(os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY") or openrouter_key())
 
     def _parse_document_sync(self, pdf_path: Path) -> Tuple[str, str, int]:
         md, backend = _extract_layout_markdown(pdf_path)
@@ -73,6 +87,19 @@ class DoclingFlashPipeline(BasePipeline):
         repair_error: Optional[str] = None,
         previous_raw: Optional[str] = None,
     ) -> Tuple[str, int, int]:
+        if openrouter_key() and not (os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")):
+            client = OpenAI(base_url=OPENROUTER_BASE_URL, api_key=openrouter_key(), timeout=60.0, max_retries=0)
+            schema_json = json.dumps(InvoiceExtraction.model_json_schema(), indent=2)
+            prompt = f"Extract invoice JSON matching this schema:\n{schema_json}\n\nLayout-preserved document:\n{parsed_payload}"
+            if repair_error:
+                prompt += f"\n\nPrevious JSON failed validation:\n{repair_error}\nPrevious:\n{previous_raw}\nReturn fixed JSON only."
+            resp = call_with_backoff(lambda: client.chat.completions.create(
+                model=self.model_id, temperature=0, response_format={"type": "json_object"},
+                messages=[{"role": "system", "content": EXTRACTION_SYSTEM_PROMPT},
+                          {"role": "user", "content": prompt}]))
+            content = resp.choices[0].message.content or "{}"
+            usage = resp.usage
+            return content, int(usage.prompt_tokens if usage else max(1, len(prompt)//4)), int(usage.completion_tokens if usage else max(1, len(content)//4))
         api_key = os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")
         client = genai.Client(api_key=api_key)
         prompt = (
@@ -85,7 +112,7 @@ class DoclingFlashPipeline(BasePipeline):
                 f"Previous output:\n{previous_raw}\nReturn fixed JSON only."
             )
 
-        resp = client.models.generate_content(
+        resp = call_with_backoff(lambda: client.models.generate_content(
             model=self.model_id,
             contents=prompt,
             config=types.GenerateContentConfig(
@@ -93,7 +120,7 @@ class DoclingFlashPipeline(BasePipeline):
                 response_mime_type="application/json",
                 response_schema=InvoiceExtraction,
             ),
-        )
+        ))
         text = resp.text or json.dumps({})
         usage = getattr(resp, "usage_metadata", None)
         in_tok = int(getattr(usage, "prompt_token_count", 0) or max(1, len(prompt) // 4))
