@@ -9,6 +9,8 @@ on:
 jobs:
   eval-gate:
     runs-on: ubuntu-latest
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
     steps:
       - uses: actions/checkout@v4
 
@@ -39,9 +41,7 @@ jobs:
           --fail-under-schema 0.98
 
       - name: Run live canary gate (when GEMINI_API_KEY is configured)
-        if: ${{ secrets.GEMINI_API_KEY != '' }}
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        if: ${{ env.GEMINI_API_KEY != '' }}
         run: >
           uv run bench run
           --pipelines docling_flash
