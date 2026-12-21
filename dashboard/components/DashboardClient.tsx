@@ -37,9 +37,9 @@ export function DashboardClient({ data }: DashboardClientProps) {
     const bestMath = [...rows].sort(
       (a, b) => b.math_invariant_pass_rate - a.math_invariant_pass_rate
     )[0];
-    const fastest = [...rows].sort(
-      (a, b) => a.p95_latency_ms - b.p95_latency_ms
-    )[0];
+    const fastest = [...rows]
+      .filter((r) => r.p95_latency_ms > 0)
+      .sort((a, b) => a.p95_latency_ms - b.p95_latency_ms)[0] ?? rows[0];
 
     return { bestF1, cheapest, bestMath, fastest };
   }, [data, activeTier]);

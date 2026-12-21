@@ -146,6 +146,17 @@ Real API run, not simulation: 12 canary documents (3 per tier), `pymupdf_mini` p
 
 Schema-valid: 100% (66.7% first attempt, rest via repair retry). Math invariant: 100%. Cost: $0.00 (free model). Median latency ~15.6s/doc, p95 ~40.6s on the free tier.
 
+### Tier 3 scans solved live (22 Dec 2026)
+
+The 0.0% above is a text-pipeline limit, not an extraction limit. Re-running **all 10 Tier 3 scanned invoices** through the `open_vlm` pipeline with `qwen2.5vl:7b` served locally by Ollama on a Colab L4 GPU (free, no API credits):
+
+| Pipeline | Model | Tier 3 docs | Line-Item F1 | Schema (first pass) | Math | Critical fields |
+|---|---|---:|---:|---:|---:|---:|
+| `pymupdf_mini` | liquid/lfm-3-1.7b:free | 3 canary | 0.0% | 0% | 100% | 14.3% |
+| `open_vlm` | qwen2.5vl:7b (Ollama) | **10 (all)** | **100.0%** | **100%** | **100%** | **100%** |
+
+Every scanned invoice extracted perfectly: vendor, invoice number/date, subtotal, tax, grand total, and every line item. Raw records: `results/live-tier3-colab.jsonl` (latency was not captured in the Colab run, so the dashboard shows n/a for that pipeline). Route by text density: text pipeline where a text layer exists, vision pipeline where it does not — both free.
+
 ![doc-eval-bench dashboard showing live results](docs/dashboard-live.svg)
 
 Live dashboard: https://doc-eval-bench.vercel.app

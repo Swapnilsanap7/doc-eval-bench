@@ -130,7 +130,7 @@ export function LeaderboardTable({
                     </span>
                   </td>
                   <td className="py-3.5 px-3 text-right font-mono tabular-nums text-[#f3f4f6]">
-                    {(m.p95_latency_ms / 1000).toFixed(2)}s
+                    {m.p95_latency_ms > 0 ? `${(m.p95_latency_ms / 1000).toFixed(2)}s` : 'n/a'}
                   </td>
                   <td className="py-3.5 px-3 min-w-[140px]">
                     <div className="flex h-1.5 w-full overflow-hidden rounded-full bg-white/[0.08]">
@@ -146,8 +146,8 @@ export function LeaderboardTable({
                       />
                     </div>
                     <div className="mt-1 flex justify-between font-mono text-[10px] text-[#6b7280] tabular-nums">
-                      <span>{m.mean_parse_latency_ms.toFixed(0)}ms parse</span>
-                      <span>{m.mean_llm_latency_ms.toFixed(0)}ms model</span>
+                      <span>{m.p95_latency_ms > 0 ? `${m.mean_parse_latency_ms.toFixed(0)}ms parse` : 'latency not captured'}</span>
+                      <span>{m.p95_latency_ms > 0 ? `${m.mean_llm_latency_ms.toFixed(0)}ms model` : ''}</span>
                     </div>
                   </td>
                   <td className="py-3.5 px-5 text-right font-mono tabular-nums text-[#f3f4f6]">
