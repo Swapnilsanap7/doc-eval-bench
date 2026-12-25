@@ -1,0 +1,11 @@
+# doc-eval-bench
+
+> Measured document extraction benchmark and automated eval harness comparing PyMuPDF, Docling/layout parsing, Native VLM, and Open VLM pipelines across 40 stratified invoice/PO PDFs in 4 difficulty tiers (clean digital, complex tables, degraded scans, edge cases). Pipelines are scored by Hungarian-aligned line-item F1, critical-field exact match, schema validity, deterministic math invariant pass rate, p95 latency, and cost per 1,000 documents.
+
+Key result: the Open VLM pipeline (qwen2.5vl:7b via Ollama) scored 100% line-item F1, 100% schema validity, and 100% math invariant pass on all 10 Tier-3 degraded scanned invoices at $0.00 per 1k docs.
+
+## Links
+
+- [Dashboard](https://doc-eval-bench.vercel.app/): Live leaderboard, unit-economics Pareto frontier, document inspector with JSON diffs, and failure post-mortem.
+- [Benchmark results JSON](https://doc-eval-bench.vercel.app/results.json): Machine-readable leaderboard and per-document results.
+- [Source code](https://github.com/Swapnilsanap7/doc-eval-bench): CLI eval harness, pipeline adapters, golden dataset, and documentation (user guide, architecture, scoring).
